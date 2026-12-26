@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/podcast-radar",
+  "title": "Podcast-Radar: Apple Podcasts, RSS Episodes & Host Emails",
+  "description": "Zero-key Apple Podcasts search, RSS/Atom episodes, VTT transcripts & host outreach email leads.",
+  "version": "1.0.0",
+  "websiteUrl": "https://r7ai.xyz/podcast",
+  "repository": {
+    "url": "https://github.com/R7lab/podcast-radar",
+    "source": "github",
+    "id": "1512121321"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/podcast-radar:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/podcast/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "freeTier": "Free zero-key remote MCP via https://r7ai.xyz/podcast/api/mcp (15 calls/hr) or unlimited local Docker stdio",
+      "categories": [
+        "podcasts",
+        "rss",
+        "apple-podcasts",
+        "outreach",
+        "lead-generation",
+        "transcripts",
+        "audio",
+        "research"
+      ],
+      "tools": [
+        "search_podcasts_directory: Search the official Apple Podcasts directory (iTunes Search API) by topic or brand keywords and optionally stream-parse live RSS 2.0 / Atom 1.0 feeds with strict SSRF & XXE guards for ownerEmail, websiteUrl, genres, episodeCount, 90-day activity, transcripts, and latestAudioUrl",
+        "extract_podcast_episodes: Stream-parse live RSS 2.0 / Atom 1.0 podcast feeds from direct public feed_urls or apple_podcast_ids to extract MP3/M4A audio URLs, Podcasting 2.0 VTT/SRT transcripts, clean plain-text show notes, duration, season, and episode numbers",
+        "find_podcast_outreach_leads: Discover podcasts by niche keywords and concurrently stream-parse live RSS/Atom feeds to harvest verified non-dummy host/owner outreach emails, website URLs, and 90-day active guest-booking leads"
+      ]
+    }
+  }
+}
