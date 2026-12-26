@@ -5,6 +5,8 @@
 [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://r7ai.xyz/podcast/api/mcp)
 [![GHCR Multi-Arch](https://img.shields.io/badge/GHCR-amd64%20%7C%20arm64-334155)](https://github.com/R7lab/podcast-radar/pkgs/container/podcast-radar)
 [![Zero Dependencies](https://img.shields.io/badge/python-3.12%20stdlib%20only-10b981)](pyproject.toml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-podcast-radar-c8547951/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-podcast-radar-c8547951)
+
 
 **Zero-Key Apple Podcasts Directory Search, SSRF/XXE-Hardened RSS 2.0 / Atom 1.0 Episode MP3/M4A & Podcasting 2.0 VTT/SRT Transcript Extraction, and Verified Host Outreach Emails — Pure Python 3.12 Stdlib (zero pip dependencies) CLI & MCP 2025-03-26 Server.**
 
